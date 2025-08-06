@@ -2,13 +2,6 @@
 
 **bash-assistant** is a Node.js CLI tool that generates Bash scripts for you using AI, based on your input.
 
-## Features
-
-- Interactive CLI: Enter your request or description, and get a Bash script generated for you.
-- Real-time streaming: See the OpenAI response as it arrives in your terminal.
-- Logging: All responses are saved in `logs/session-YYYYMMDD.log`.
-- Modular codebase for easy maintenance and extension.
-
 ## Getting Started
 
 ### Prerequisites
