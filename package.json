@@ -1,0 +1,19 @@
+{
+  "name": "bash-assistant",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "description": "CLI command that uses ai to generate bash files based on user input.",
+  "main": "src/index.js",
+  "bin": {
+    "bash-assistant": "bin/codex-terminal.js"
+  },
+  "scripts": {
+    "start": "node bin/codex-terminal.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "openai": "^4.0.0"
+  }
+}
